@@ -1,22 +1,29 @@
-I’m an analytical chemist and computational mass spectrometrist. I build measurement systems: methods and instruments, and the software that turns what they measure into decisions that can be defended.
+I'm an analytical chemist and computational mass spectrometrist. I build measurement systems using methods, instrumentation, and software to produce reliable results.
 
-## What I work on
+My work spans analytical method development, mass spectrometry, computational chemistry, and scientific software. I focus on reproducible workflows, traceable results, and distinguishing what the evidence supports from what remains uncertain.
 
-### Measurement → decision
+## Projects
 
-**[MassFlow](https://github.com/janusson/MassFlow)** — tandem mass spectra annotated against local spectral libraries, with target-decoy FDR and provenance written alongside every result. The product contract lives in `docs/CAPABILITY_MATRIX.md`; a silently shrunk target pool aborts the run rather than biasing the FDR.
+### Mass spectrometry and scientific computing
 
-### Data access
+**[MSMCP](https://github.com/janusson/MSMCP)** — An open-source Model Context Protocol server that gives AI agents access to mass spectrometry tools. Supports exact-mass calculations, isotope analysis, spectral similarity, quality control, and library searching. Spectral data remains server-side, with provenance attached to derived results.
 
-**[MSMCP](https://github.com/janusson/MSMCP)** — mass spectrometry tools for AI clients over the Model Context Protocol ([msmcp.dev](https://msmcp.dev)). Spectra cross a tool boundary as server-side references, never as context-window payloads, and every derived result carries provenance. Search significance is deliberately uncalibrated, and the repository says so.
+Website: [msmcp.dev](https://msmcp.dev)
 
-**[ChromaMCP](https://github.com/janusson/ChromaMCP)** — the chromatographic counterpart, scoped against USP `<621>`/`<1058>` and ICH Q2(R2)/Q14. Specification stage; no implementation yet.
+**[MassFlow](https://github.com/janusson/MassFlow)** — A local-first MS/MS annotation engine for searching experimental spectra against reference libraries. Provides candidate ranking, target-decoy confidence diagnostics, and traceable exports. Designed to distinguish spectral similarity from confirmed chemical identification.
 
-### Computational chemistry
+**[ChromaMCP](https://github.com/janusson/ChromaMCP)** — Planned chromatographic analysis tools for AI-assisted scientific workflows, informed by USP and ICH standards. Currently at the specification stage.
 
-Collision cross-section determination for ion mobility–mass spectrometry, and substructure work. Private while unfinished.
+### Quantitative software
+
+**[PySharpe](https://github.com/janusson/PySharpe)** — A Python toolkit for quantitative portfolio research, optimization, and backtesting, with particular attention to Canadian investors, account structures, and reproducible financial analysis.
+
+### Research in progress
+
+Computational ion mobility–mass spectrometry, collision cross-section determination, and molecular substructure analysis. Some work remains private during development.
 
 ## Elsewhere
 
-- Writing and publications: [ericjanusson.ca](https://ericjanusson.ca)
-- Email: [eric@ericjanusson.ca](mailto:eric@ericjanusson.ca)
+- **Website, research, and publications:** [ericjanusson.ca](https://ericjanusson.ca)
+- **Researcher ID:** [ORCID](https://orcid.org/0000-0002-3207-7067)
+- **Contact:** [eric@ericjanusson.ca](mailto:eric@ericjanusson.ca)
