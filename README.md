@@ -6,17 +6,17 @@ My work spans analytical method development, mass spectrometry, computational ch
 
 ### Mass spectrometry and scientific computing
 
-**[MSMCP](https://github.com/janusson/MSMCP)** — An open-source Model Context Protocol server that gives AI agents access to mass spectrometry tools. Supports exact-mass calculations, isotope analysis, spectral similarity, quality control, and library searching. Spectral data remains server-side, with provenance attached to derived results.
+**[MSMCP](https://github.com/janusson/MSMCP)** — An open-source Model Context Protocol server for exact-mass calculations, isotope analysis, spectral comparison, quality control, and library searching. Server-side spectral references keep large data payloads out of client conversations. Library search produces similarity-ranked candidates, not statistically calibrated identifications.
 
 Website: [msmcp.dev](https://msmcp.dev)
 
-**[MassFlow](https://github.com/janusson/MassFlow)** — A local-first MS/MS annotation engine for searching experimental spectra against reference libraries. Provides candidate ranking, target-decoy confidence diagnostics, and traceable exports. Designed to distinguish spectral similarity from confirmed chemical identification.
+**[MassFlow](https://github.com/janusson/MassFlow)** — A local-first MS/MS annotation engine for searching experimental spectra against reference libraries. Provides candidate ranking, uncalibrated target-decoy diagnostics, and traceable CSV exports. Designed to distinguish spectral similarity from confirmed chemical identification.
 
-**[ChromaMCP](https://github.com/janusson/ChromaMCP)** — Planned chromatographic analysis tools for AI-assisted scientific workflows, informed by USP and ICH standards. Currently at the specification stage.
+**[ChromaMCP](https://github.com/janusson/ChromaMCP)** — Planned chromatographic analysis tools for AI-assisted scientific workflows, informed by USP and ICH standards. The default branch contains the specification; an initial implementation is under [draft review](https://github.com/janusson/ChromaMCP/pull/1).
 
 ### Quantitative software
 
-**[PySharpe](https://github.com/janusson/PySharpe)** — A Python toolkit for quantitative portfolio research, optimization, and backtesting, with particular attention to Canadian investors, account structures, and reproducible financial analysis.
+**[PySharpe](https://github.com/janusson/PySharpe)** — A Python research workspace for portfolio analytics, optimization, backtesting, and contribution simulation under Canadian account assumptions. Results depend on data and model assumptions and are not investment advice.
 
 ### Research in progress
 
