@@ -1,6 +1,6 @@
 I'm an analytical chemist and computational mass spectrometrist. I build measurement systems using instrumentation, methods, and software, to produce trustworthy chemical analyses.
 
-My work spans analytical method development, mass spectrometry, computational chemistry, and scientific software. I focus on reproducible workflows, traceable results, and distinguishing what the evidence supports from what remains uncertain.
+My work spans analytical method development, mass spectrometry, computational chemistry, and scientific software. I focus on reproducible workflows, traceable results, and distinguishing what the evidence supports from what is uncertain.
 
 ## Projects
 
