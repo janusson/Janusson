@@ -11,10 +11,10 @@ I develop analytical methods and scientific software that turn complex measureme
 | Project | What it does | Status |
 | --- | --- | --- |
 | [**MSMCP**](https://github.com/janusson/MSMCP) | Local Model Context Protocol server for exact-mass calculations, isotope and adduct chemistry, spectral comparison, quality control, and library search. Server-side data references keep large spectra out of AI context windows. | Released · [PyPI](https://pypi.org/project/msmcp/) · [Documentation](https://msmcp.dev/) · [Offline workflows](https://github.com/janusson/MSMCP/tree/4695f3de63d358ccd3645b9df644ca4f4e0a792d/examples) |
-| [**MassFlow**](https://github.com/janusson/MassFlow) | Local small-molecule MS/MS library search using classical spectral similarity, ranked candidate annotations, SQLite libraries, and provenance-linked CSV exports. | Exploratory alpha · [Quickstart](https://github.com/janusson/MassFlow/blob/460279ddac49e0ac45eeac52598e0546f27d2584/docs/getting-started/quickstart.md) |
+| [**MassFlow**](https://github.com/janusson/MassFlow) | Local small-molecule MS/MS library search using classical spectral similarity, ranked candidate annotations, SQLite libraries, and provenance-linked CSV exports. | Exploratory alpha · [Quickstart](https://github.com/janusson/MassFlow/blob/7f940394c321e3150cad81dc85a3906b29c56049/docs/getting-started/quickstart.md#worked-example-a-synthetic-msms-library-search) |
 | **MassPilot** | Scientific review software for inspecting the analytical evidence behind proposed LC-HRMS compound annotations. | Proprietary · In development |
 
-MSMCP and MassFlow return similarity-ranked candidates rather than confirmed compound identities. Neither claims calibrated identification false-discovery rates. See [MSMCP evidence and interpretation](https://github.com/janusson/MSMCP/blob/main/docs/evidence-and-interpretation.md) and the [MassFlow capability matrix](https://github.com/janusson/MassFlow/blob/main/docs/CAPABILITY_MATRIX.md) for scope and limitations.
+MSMCP and MassFlow rank library candidates by similarity. Confirming compound identity requires independent analytical evidence, and the rankings have no calibrated false-discovery rate. See [MSMCP evidence and interpretation](https://github.com/janusson/MSMCP/blob/main/docs/evidence-and-interpretation.md) and the [MassFlow capability matrix](https://github.com/janusson/MassFlow/blob/main/docs/CAPABILITY_MATRIX.md) for scope and limitations.
 
 ## Other software and technical work
 
