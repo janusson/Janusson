@@ -4,7 +4,7 @@
 
 I develop software for analytical science, mass spectrometry, and quantitative research. I bring experimental measurements and computational methods together, with an emphasis on reproducible workflows, data integrity, and results scientists can inspect.
 
-[Professional portfolio](https://ericjanusson.ca) · [Publications on ORCID](https://orcid.org/0000-0002-3207-7067) · [Email me](mailto:eric@ericjanusson.ca)
+[Professional portfolio](https://ericjanusson.ca/) · [Publications on ORCID](https://orcid.org/0000-0002-3207-7067) · [Email me](mailto:eric@ericjanusson.ca)
 
 ## Scientific software
 
@@ -16,7 +16,7 @@ I develop software for analytical science, mass spectrometry, and quantitative r
 
 ## Quantitative software
 
-[**PySharpe**](https://github.com/janusson/PySharpe) — A Python research workspace for portfolio analytics, optimization, and backtesting, with support for modelling Canadian investment accounts.
+[**PySharpe**](https://ericjanusson.ca/projects/#pysharpe) — A Python research workspace for portfolio analytics, optimization, and backtesting, with support for modelling Canadian investment accounts.
 
 ## Research interests
 
