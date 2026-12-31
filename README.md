@@ -6,6 +6,16 @@ I develop analytical methods and scientific software that turn complex measureme
 
 [Professional website](https://ericjanusson.ca) · [Publications](https://ericjanusson.ca/publications/) · [ORCID](https://orcid.org/0000-0002-3207-7067) · [Contact](mailto:eric@ericjanusson.ca)
 
+## Carbon Twelve Software
+
+I run [**Carbon Twelve Software**](https://carbontwelve.ca), an independent Canadian software business developing scientific tools and native macOS applications.
+
+**Correct, beautiful, fast, simple.**
+
+I am available for custom application development, scientific software consulting, analytical data processing, workflow automation, and research collaborations. I work with researchers, laboratories, and businesses to develop practical, reproducible solutions to technical problems.
+
+For commercial inquiries, custom development, or software licensing, contact [eric@carbontwelve.ca](mailto:eric@carbontwelve.ca).
+
 ## Selected scientific software
 
 | Project | What it does | Status |
