@@ -29,7 +29,6 @@ MSMCP and MassFlow rank library candidates by similarity. Confirming compound id
 ## Other software and technical work
 
 - [**PySharpe**](https://github.com/janusson/PySharpe) — Python portfolio analytics, optimization, and backtesting research with Canadian investment-account modelling. [Run the offline rebalance example](https://github.com/janusson/PySharpe/tree/e4a6be1777ac2b3f66d9820400bdb5326b4d28f1/examples/rebalance_demo).
-- [**Common Prompts**](https://github.com/janusson/common-prompts) — Vendor-neutral instructions for reproducible, evidence-based AI-assisted software development.
 - [**ChromaMCP**](https://github.com/janusson/ChromaMCP) — Early-stage specification for chromatographic domain tools; not yet implemented.
 
 ## Scientific and engineering expertise
