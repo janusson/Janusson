@@ -20,16 +20,16 @@ For commercial inquiries, custom development, or software licensing, contact [er
 
 | Project | What it does | Status |
 | --- | --- | --- |
-| [**MSMCP**](https://github.com/janusson/MSMCP) | Local Model Context Protocol server for exact-mass calculations, isotope and adduct chemistry, spectral comparison, quality control, and library search. Server-side data references keep large spectra out of AI context windows. | Released · [PyPI](https://pypi.org/project/msmcp/) · [Documentation](https://msmcp.dev/) · [Offline workflows](https://github.com/janusson/MSMCP/tree/4695f3de63d358ccd3645b9df644ca4f4e0a792d/examples) |
-| [**MassFlow**](https://github.com/janusson/MassFlow) | Local small-molecule MS/MS library search using classical spectral similarity, ranked candidate annotations, SQLite libraries, and provenance-linked CSV exports. | Exploratory alpha · [Quickstart](https://github.com/janusson/MassFlow/blob/7f940394c321e3150cad81dc85a3906b29c56049/docs/getting-started/quickstart.md#worked-example-a-synthetic-msms-library-search) |
+| [**MSMCP**](https://github.com/janusson/MSMCP) | Local Model Context Protocol server for exact-mass calculations, isotope and adduct chemistry, spectral comparison, quality control, and library search. Server-side data references keep large spectra out of AI context windows. | Released · [PyPI](https://pypi.org/project/msmcp/) · [Documentation](https://msmcp.dev/) · [Offline workflows](https://github.com/janusson/MSMCP/tree/main/examples) |
+| [**MassFlow**](https://github.com/janusson/MassFlow) | Local small-molecule MS/MS library search using classical spectral similarity, ranked candidate annotations, SQLite libraries, and provenance-linked CSV exports. | Exploratory alpha · Not yet published · [Quickstart](https://github.com/janusson/MassFlow/blob/main/docs/getting-started/quickstart.md#worked-example-a-synthetic-msms-library-search) |
 | **MassPilot** | Scientific review software for inspecting the analytical evidence behind proposed LC-HRMS compound annotations. | Proprietary · In development |
 
 MSMCP and MassFlow rank library candidates by similarity. Confirming compound identity requires independent analytical evidence, and the rankings have no calibrated false-discovery rate. See [MSMCP evidence and interpretation](https://github.com/janusson/MSMCP/blob/main/docs/evidence-and-interpretation.md) and the [MassFlow capability matrix](https://github.com/janusson/MassFlow/blob/main/docs/CAPABILITY_MATRIX.md) for scope and limitations.
 
 ## Other software and technical work
 
-- [**PySharpe**](https://github.com/janusson/PySharpe) — Python portfolio analytics, optimization, and backtesting research with Canadian investment-account modelling. [Run the offline rebalance example](https://github.com/janusson/PySharpe/tree/e4a6be1777ac2b3f66d9820400bdb5326b4d28f1/examples/rebalance_demo).
-- [**ChromaMCP**](https://github.com/janusson/ChromaMCP) — Early-stage specification for chromatographic domain tools; not yet implemented.
+- [**PySharpe**](https://github.com/janusson/PySharpe) — Python portfolio analytics, optimization, and backtesting research with Canadian investment-account modelling. [Run the offline rebalance example](https://github.com/janusson/PySharpe/tree/main/examples/rebalance_demo).
+- [**ChromaMCP**](https://github.com/janusson/ChromaMCP) — Implementation candidate for local chromatographic MCP tools (mzML ingestion, cited metrics, sequence evaluation, longitudinal QC); no package release or tag published.
 
 ## Scientific and engineering expertise
 
