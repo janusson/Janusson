@@ -2,13 +2,13 @@
 
 **Analytical Chemist · Mass Spectrometrist · Scientific Software Developer**
 
-I develop analytical methods and scientific software that turn complex measurements into reproducible, inspectable results. My work spans experimental mass spectrometry, laboratory operations, computational analysis, and AI-assisted scientific workflows.
+I develop analytical methods and scientific software.
 
-[Professional website](https://ericjanusson.ca) · [Publications](https://ericjanusson.ca/publications/) · [ORCID](https://orcid.org/0000-0002-3207-7067) · [Contact](mailto:eric@ericjanusson.ca)
+[Professional website](https://ericjanusson.ca) · [Publications](https://ericjanusson.ca/publications/) · [ORCID](https://orcid.org/0000-0002-3207-7067) · [Contact](mailto:eric@carbontwelve.ca)
 
 ## Carbon Twelve Software
 
-I run [**Carbon Twelve Software**](https://carbontwelve.ca), an independent Canadian software business developing scientific tools and native macOS applications.
+I run [**Carbon Twelve Software**](https://carbontwelve.ca), an independent studio developing native macOS applications.
 
 **Correct, beautiful, fast, simple.**
 
